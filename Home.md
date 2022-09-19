@@ -25,7 +25,7 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 
 ### Coderen
-
+Het coderen ging vrij vlekkeloos. Luuk en Stefan bouwden in de root map aan de site en wisten zo een geanimeerde sterrenhemel te ontwikkelen met Javascript en een zonnestelsel te laten bewegen dankzij CSS. Tessa en Michelle experimenteerden in een map lager hoe sommige elementen beïnvloedbaar zijn en pastte elementen aan hoe zij reageerde. 
 
 ### Integreren
 
