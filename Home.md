@@ -28,14 +28,24 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 Het coderen ging vrij vlekkeloos. Luuk en Stefan bouwden in de root map aan de site en wisten zo een geanimeerde sterrenhemel te ontwikkelen met Javascript en een zonnestelsel te laten bewegen dankzij CSS. Tessa en Michelle experimenteerden in een map lager hoe sommige elementen beïnvloedbaar zijn en pastte elementen aan hoe zij reageerde. 
 <br><br>
 Tijdens het ontwikkelen bouwde Luuk een landingssection waar doormiddel van scrollen de gebruiker op de zonnestelsel section kwam. Echter werkte het scrollen niet nadat we het op meerdere apparaten hadden uitgeprobeerd.
+<br><br>
 <img width="1509" alt="Schermafbeelding 2022-09-19 om 13 34 24" src="https://user-images.githubusercontent.com/89298385/191013492-191e64ef-c117-4c78-8a24-0704ee45fb09.png">
+<img width="526" alt="Schermafbeelding 2022-09-19 om 14 53 34" src="https://user-images.githubusercontent.com/89298385/191021850-358420f5-60e3-48b5-bb46-e7e4e22cc23b.png">
+<img width="645" alt="Schermafbeelding 2022-09-19 om 14 53 50" src="https://user-images.githubusercontent.com/89298385/191021855-5c3d5f57-f029-40a8-a0b9-a1fb0ec974ca.png">
 
 
 ### Integreren
+Tijdens het integreren ontstond er een keer een merge conflict waarbij de live code bij Luuk een error ontstond. Dit hadden we opgelost door de code handmatig en eenmalig aan weten te passen. Voor de toekomst is het handig hierin een manier te vinden om parallel naast elkaar te coderen zonder grote impact te leveren op elkaars werk. 
+<br><br>
+<img width="970" alt="Schermafbeelding 2022-09-19 om 15 10 34" src="https://user-images.githubusercontent.com/89298385/191025618-c882b123-652f-4167-a1d1-58903ba7a19c.png">
+<img width="1158" alt="Schermafbeelding 2022-09-19 om 15 13 11" src="https://user-images.githubusercontent.com/89298385/191025628-aeaca59f-912f-40d9-8cbe-3ca5672fb835.png">
+
+
 
 
 ### Testen
 Bij het testen van de overzichtspagina, maakten ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hadden gebruikt en deze een resolutie van c.a. 3000 x 2000 pixels had, vertraagde de site met 10 seconden.
+<br>
 ![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
 ![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190636733-14a39139-32f7-44c1-9899-5ed09b53900e.png)
 
