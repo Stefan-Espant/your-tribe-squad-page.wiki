@@ -26,6 +26,10 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 ### Coderen
 Het coderen ging vrij vlekkeloos. Luuk en Stefan bouwden in de root map aan de site en wisten zo een geanimeerde sterrenhemel te ontwikkelen met Javascript en een zonnestelsel te laten bewegen dankzij CSS. Tessa en Michelle experimenteerden in een map lager hoe sommige elementen beïnvloedbaar zijn en pastte elementen aan hoe zij reageerde. 
+<br><br>
+Tijdens het ontwikkelen bouwde Luuk een landingssection waar doormiddel van scrollen de gebruiker op de zonnestelsel section kwam. Echter werkte het scrollen niet nadat we het op meerdere apparaten hadden uitgeprobeerd.
+<img width="1509" alt="Schermafbeelding 2022-09-19 om 13 34 24" src="https://user-images.githubusercontent.com/89298385/191013492-191e64ef-c117-4c78-8a24-0704ee45fb09.png">
+
 
 ### Integreren
 
