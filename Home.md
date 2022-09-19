@@ -10,12 +10,18 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, s
 
 ### Analyseren
 Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achtig thema onze overzichtspagina. 
-Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina
+Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin 
 
 ![Schermafbeelding 2022-09-15 om 21 15 08](https://user-images.githubusercontent.com/89298385/190581174-babbbaa2-9c70-40cc-af04-d98c9bd6029b.png)
 
 
 ### Ontwerpen 
+
+
+<img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 12" src="https://user-images.githubusercontent.com/89298385/190638307-3851b53d-eaa1-4e78-b797-3d2356966a23.png">
+<img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 21" src="https://user-images.githubusercontent.com/89298385/190638327-871a91cb-ab53-43d1-b0ff-5ae198170bd0.png">
+<img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
+
 
 
 ### Coderen
@@ -25,8 +31,9 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 
 ### Testen
-Bij het testen van de 
-![Uploading Scherm
-![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190582125-95e3bb90-d947-4aff-aa42-36b2b64cccc9.png)
-afbeelding 2022-09-15 om 21.13.42.png…]()
+Bij het testen van de overzichtspagina, maakten ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hadden gebruikt en deze een resolutie van c.a. 3000 x 2000 pixels had, vertraagde de site met 10 seconden.
+![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
+![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190636733-14a39139-32f7-44c1-9899-5ed09b53900e.png)
+
+
 
