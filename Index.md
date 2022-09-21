@@ -13,7 +13,10 @@ die vervolgens doormiddel van een hover-effect naar de voorgrond komt. De visuel
 
 ### Ontwerpen 
 Een van Tessa's eerste schetsen
-<img width="720" alt="tessaschets"https://user-images.githubusercontent.com/112861180/191476503-c9b17b6e-9844-4e2c-b36a-ae44b333123b.jpeg>
+
+
+<img width="720" alt="Schets-Squad-Page" src="https://user-images.githubusercontent.com/112861180/191479933-aabd5644-fbcf-42eb-b622-14368be3f2f0.jpeg">
+
 
 <img width="720" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191477824-1628e0f5-c6c6-41c8-b91f-68a10b931d1e.png">
 
