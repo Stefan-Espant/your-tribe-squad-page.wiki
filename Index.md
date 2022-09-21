@@ -9,8 +9,7 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 ### Ontwerpen 
 Een van Tessa's eerste schetsen
-<img width="720"alt="tessaschets" src="https://user-images.githubusercontent.com/112861180/191474875-bd3d7cf1-c844-4cb6-8a3c-f5d8116e6ec8.jpeg">
-![Schets-Squad-Page](https://user-images.githubusercontent.com/112861180/191476503-c9b17b6e-9844-4e2c-b36a-ae44b333123b.jpeg)
+<img width="720"alt="tessaschets"![Schets-Squad-Page](https://user-images.githubusercontent.com/112861180/191476503-c9b17b6e-9844-4e2c-b36a-ae44b333123b.jpeg)>
 
 
 
