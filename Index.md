@@ -17,8 +17,9 @@ Een van Tessa's eerste schetsen
 
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 21" src="https://user-images.githubusercontent.com/89298385/190638327-871a91cb-ab53-43d1-b0ff-5ae198170bd0.png">
 
-<h2> Eindschets <h2>
+##  Eindschets 
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
+Individueel heeft elk teamlid schetsen gemaakt. Vanuit de 3 bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
 
 
 
