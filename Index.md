@@ -39,7 +39,3 @@ Bij het testen van de overzichtspagina, maakten ons team gebruik van Google Page
 ![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
 ![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190636733-14a39139-32f7-44c1-9899-5ed09b53900e.png)
 
-
-### Stefan's experience
-
-
