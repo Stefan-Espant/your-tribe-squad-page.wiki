@@ -12,9 +12,6 @@ die vervolgens doormiddel van een hover-effect naar de voorgrond komt. De visuel
 
 
 ### Ontwerpen 
-Een van Tessa's eerste schetsen
-
-
 <img width="720" alt="Schets-Squad-Page" src="https://user-images.githubusercontent.com/112861180/191479933-aabd5644-fbcf-42eb-b622-14368be3f2f0.jpeg">
 
 
@@ -25,7 +22,7 @@ Een van Tessa's eerste schetsen
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 21" src="https://user-images.githubusercontent.com/89298385/190638327-871a91cb-ab53-43d1-b0ff-5ae198170bd0.png">
 
 ## Eindschets 
-Individueel heeft elk teamlid schetsen gemaakt. Vanuit de 3 bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
+Individueel heeft elk teamlid schetsen gemaakt. Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
 
 
