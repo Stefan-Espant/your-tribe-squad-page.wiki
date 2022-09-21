@@ -45,7 +45,7 @@ Tijdens het ontwikkelen bouwde Luuk een landingssection waar doormiddel van scro
 
 
 ### Integreren
-Tijdens het integreren ontstond er een keer een merge conflict waarbij de live code bij Luuk een error ontstond. Dit hadden we opgelost door de code handmatig en eenmalig aan weten te passen. Voor de toekomst is het handig hierin een manier te vinden om parallel naast elkaar te coderen zonder grote impact te leveren op elkaars werk. 
+Tijdens het integreren ontstond er een merge conflict waarbij in de live code bij Luuk een error ontstond. Dit hebben we opgelost door de code handmatig aan te passen. Voor de toekomst is het handig hierin een manier te vinden om parallel naast elkaar te coderen zonder grote impact te leveren op elkaars werk. 
 <br><br>
 <img width="970" alt="Schermafbeelding 2022-09-19 om 15 10 34" src="https://user-images.githubusercontent.com/89298385/191025618-c882b123-652f-4167-a1d1-58903ba7a19c.png">
 <img width="1158" alt="Schermafbeelding 2022-09-19 om 15 13 11" src="https://user-images.githubusercontent.com/89298385/191025628-aeaca59f-912f-40d9-8cbe-3ca5672fb835.png">
@@ -54,7 +54,7 @@ Tijdens het integreren ontstond er een keer een merge conflict waarbij de live c
 
 
 ### Testen
-Bij het testen van de overzichtspagina, maakten ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hadden gebruikt en deze een resolutie van c.a. 3000 x 2000 pixels had, vertraagde de site met 10 seconden.
+Bij het testen van de overzichtspagina maakte ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hebben gebruikt (en deze een resolutie van c.a. 3000 x 2000 pixels per foto had) vertraagde de site met 10 seconden.
 <br>
 ![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
 ![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190636733-14a39139-32f7-44c1-9899-5ed09b53900e.png)
