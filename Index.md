@@ -17,13 +17,16 @@ Onderstaande schets is van Tessa. Hier zie je een spiraalvormige carousel waarop
 <img width="720" alt="Schets-Squad-Page" src="https://user-images.githubusercontent.com/112861180/191479933-aabd5644-fbcf-42eb-b622-14368be3f2f0.jpeg">
 
 michelle's schets
+
 <img width="720" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191477824-1628e0f5-c6c6-41c8-b91f-68a10b931d1e.png">
 
+twee schetsen van Stefan
 
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 12" src="https://user-images.githubusercontent.com/89298385/190638307-3851b53d-eaa1-4e78-b797-3d2356966a23.png">
 
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 21" src="https://user-images.githubusercontent.com/89298385/190638327-871a91cb-ab53-43d1-b0ff-5ae198170bd0.png">
-twee schetsen van Stefan
+
+
 
 Luuk was in deze fase nog geen onderdeel van ons team en heeft daarom geen schets. 
 
