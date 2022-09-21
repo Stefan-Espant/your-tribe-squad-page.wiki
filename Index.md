@@ -29,7 +29,7 @@ Twee onderstaande schetsen zijn van Stefan.
 Luuk was in deze fase nog geen onderdeel van ons team en heeft daarom geen schets. 
 
 ### Eindschets 
-Individueel heeft elk teamlid schetsen gemaakt. Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
+Individueel heeft elk teamlid schetsen gemaakt. <br>Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
 
 
@@ -38,10 +38,12 @@ Individueel heeft elk teamlid schetsen gemaakt. Vanuit de bovenstaande schetsen 
 Het coderen ging vrij vlekkeloos. Luuk en Stefan bouwden in de root map aan de site en wisten zo een geanimeerde sterrenhemel te ontwikkelen met Javascript en een zonnestelsel te laten bewegen dankzij CSS. Tessa en Michelle experimenteerden in een map lager hoe sommige elementen beïnvloedbaar zijn en pastte elementen aan hoe zij reageerde. 
 <br><br>
 Tijdens het ontwikkelen bouwde Luuk een landingssection waar doormiddel van scrollen de gebruiker op de zonnestelsel section kwam. Echter werkte het scrollen niet nadat we het op meerdere apparaten hadden uitgeprobeerd.
-<br><br>
-<img width="1509" alt="Schermafbeelding 2022-09-19 om 13 34 24" src="https://user-images.githubusercontent.com/89298385/191013492-191e64ef-c117-4c78-8a24-0704ee45fb09.png">
-<img width="526" alt="Schermafbeelding 2022-09-19 om 14 53 34" src="https://user-images.githubusercontent.com/89298385/191021850-358420f5-60e3-48b5-bb46-e7e4e22cc23b.png">
-<img width="645" alt="Schermafbeelding 2022-09-19 om 14 53 50" src="https://user-images.githubusercontent.com/89298385/191021855-5c3d5f57-f029-40a8-a0b9-a1fb0ec974ca.png">
+
+<img width="433" alt="Schermafbeelding 2022-09-21 om 14 23 02" src="https://user-images.githubusercontent.com/89298385/191502597-f9ed7ef5-a268-4ae5-a5e7-ef3c5ecc41e1.png">
+
+https://github.com/Stefan-Espant/your-tribe-squad-page/blob/8b4edac1ef8adabaf8867ff2a4b97b34f229bd8c/styles/style.css#L461-L484 
+
+De bovenstaande code genereert het glow effect wanneer de gebruiker over een student hovert of tabt.
 
 
 ### Integreren
