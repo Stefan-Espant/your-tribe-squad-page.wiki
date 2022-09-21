@@ -5,6 +5,9 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 
 ![Schermafbeelding 2022-09-15 om 21 15 08](https://user-images.githubusercontent.com/89298385/190581174-babbbaa2-9c70-40cc-af04-d98c9bd6029b.png)>
+In de eerste sketch zie je een maan midden in het midden van het scherm. Hierom heen zweven allemaal planeten, waarin de mugshots worden weergeven. 
+
+die vervolgens doormiddel van een hover-effect naar de voorgrond komt. De visuele kaart van een glas/3D-effect en wil daarnaast gebruik maken van lichte kleuren en soft tones, zodat de huisstyl kenmerkend is die ik toepas. In de linker folder komt "Who Is Michelle?" te staan, hierin vertel ik over wie ik ben en wat ik doe, rechts worden mijn dromen, ambities uitgeschreven, er wordt een click knop in verwerkt, waardoor de kaart 180deg flipt. Op de achterkant staan contact gegevens.
 
 
 
