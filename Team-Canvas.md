@@ -3,8 +3,10 @@
 
 > 12 september 2022<br>
 
-Aan het begin van de week stelden we binnen Miro een Team Canvas op.
-Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, sinds woensdag, ook Luuk vulden we onze wensen, vaardigheden en onze rollen binnen de task in.
+Aan het begin van de week stelden we binnen Miro een Team Canvas op. 
+Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, sinds woensdag, ook Luuk vulden we onze wensen, vaardigheden en onze rollen binnen de task in. 
+
+
 
 ![Schermafbeelding 2022-09-15 om 21 13 15](https://user-images.githubusercontent.com/89298385/190491486-4b2df5cc-8500-47d9-a66c-2bb9bd4fb4c7.png)
 
