@@ -11,6 +11,7 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 ### Ontwerpen 
 Een van Tessa's eerste schetsen
 <img width="720" alt="tessaschets"https://user-images.githubusercontent.com/112861180/191476503-c9b17b6e-9844-4e2c-b36a-ae44b333123b.jpeg>
+<img width="968" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191477824-1628e0f5-c6c6-41c8-b91f-68a10b931d1e.png">
 
 
 
