@@ -15,8 +15,9 @@ Onderstaande schets is van Tessa. Hier zie je een spiraalvormige carousel waarop
 
 Schets Michelle: In de sketch zie je een maan midden in het midden van het scherm. Hierom heen zweven allemaal planeten, waarin de mugshots worden weergeven. De platen draaien rond de maand heen. 
 
+<img width="942" alt="Screenshot 2022-09-22 at 16 14 22" src="https://user-images.githubusercontent.com/106346778/191770937-6fcc66bf-656c-4f66-84bf-23d0976f6b97.png">
 
-<img width="720" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191477824-1628e0f5-c6c6-41c8-b91f-68a10b931d1e.png">
+
 
 Twee onderstaande schetsen zijn van Stefan. 
 
