@@ -66,4 +66,8 @@ Bij het testen van de overzichtspagina maakte ons team gebruik van Google Pagesp
 <br>
 ![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
 ![Schermafbeelding 2022-09-15 om 21 13 56](https://user-images.githubusercontent.com/89298385/190636733-14a39139-32f7-44c1-9899-5ed09b53900e.png)
+<br>
+De recenste versie gaf de Google Pagespeed Insight een score van 93 voor Desktop.
+<img width="938" alt="Schermafbeelding 2022-09-22 om 14 09 38" src="https://user-images.githubusercontent.com/89298385/191744529-320347d4-98bb-4a2b-ab07-0bcc21918456.png">
+
 
