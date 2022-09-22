@@ -4,8 +4,6 @@ Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pag
 
 
 
-![Schermafbeelding 2022-09-15 om 21 15 08](https://user-images.githubusercontent.com/89298385/190581174-babbbaa2-9c70-40cc-af04-d98c9bd6029b.png)>
-
 
 
 ### Ontwerpen 
