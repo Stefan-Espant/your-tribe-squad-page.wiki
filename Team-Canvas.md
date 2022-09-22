@@ -8,7 +8,7 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, s
 
 
 
-![Schermafbeelding 2022-09-15 om 21 13 15](https://user-images.githubusercontent.com/89298385/190491486-4b2df5cc-8500-47d9-a66c-2bb9bd4fb4c7.png)
+![Schermafbeelding 2022-09-15 om 21 15 08](https://user-images.githubusercontent.com/89298385/190581174-babbbaa2-9c70-40cc-af04-d98c9bd6029b.png)>
 
 
 We hebben gedurende het project gewerkt met het planningboard om in kaart te brengen welke taken er nog open stonden en wie wat op pakt.
