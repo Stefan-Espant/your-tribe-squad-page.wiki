@@ -52,6 +52,12 @@ Tijdens het integreren ontstond er een merge conflict waarbij in de live code bi
 <img width="970" alt="Schermafbeelding 2022-09-19 om 15 10 34" src="https://user-images.githubusercontent.com/89298385/191025618-c882b123-652f-4167-a1d1-58903ba7a19c.png">
 <img width="1158" alt="Schermafbeelding 2022-09-19 om 15 13 11" src="https://user-images.githubusercontent.com/89298385/191025628-aeaca59f-912f-40d9-8cbe-3ca5672fb835.png">
 
+Tijdens het valideren heeft Stefan de broncode van de index.html 3x aangepast.
+De meeste fouten waren het verkeerd linken van Javascript bestanden, 
+<img width="1080" alt="Schermafbeelding 2022-09-22 om 13 52 49" src="https://user-images.githubusercontent.com/89298385/191744293-f5852d3c-4d5b-4748-8b6a-4d550a00669c.png">
+<img width="1080" alt="Schermafbeelding 2022-09-22 om 13 53 02" src="https://user-images.githubusercontent.com/89298385/191744302-f21a6a4c-d2ba-4955-8bf6-218e8d985f32.png">
+<img width="1080" alt="Schermafbeelding 2022-09-22 om 14 04 21" src="https://user-images.githubusercontent.com/89298385/191744308-6039a1d5-824f-44a8-ac64-592d412fae5c.png">
+
 
 
 
