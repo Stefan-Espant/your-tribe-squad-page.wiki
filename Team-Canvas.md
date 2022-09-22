@@ -7,8 +7,9 @@ Aan het begin van de week stelden we binnen Miro een Team Canvas op.
 Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, sinds woensdag, ook Luuk vulden we onze wensen, vaardigheden en onze rollen binnen de task in. 
 
 
+<img width="942" alt="Screenshot 2022-09-22 at 16 14 22" src="https://user-images.githubusercontent.com/106346778/191771427-fa6b249c-36c8-4084-a0e6-df0591d2d1e8.png">
 
-![Schermafbeelding 2022-09-15 om 21 15 08](https://user-images.githubusercontent.com/89298385/190581174-babbbaa2-9c70-40cc-af04-d98c9bd6029b.png)>
+
 
 
 We hebben gedurende het project gewerkt met het planningboard om in kaart te brengen welke taken er nog open stonden en wie wat op pakt.
