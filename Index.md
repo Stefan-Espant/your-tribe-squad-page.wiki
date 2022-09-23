@@ -3,6 +3,7 @@ Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achti
 Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin kregen we allemaal een goed beeld van welke stijl we wilden uitstralen naar de gebruiker toe.
 
 
+<img width="561" alt="Screenshot 2022-09-23 at 13 11 34" src="https://user-images.githubusercontent.com/106346778/191948367-f568ff6f-37b0-4575-9235-ee3f4f2c052e.png">
 
 
 
