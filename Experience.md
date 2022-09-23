@@ -19,4 +19,4 @@ Iedereen heeft goed zijn functie uitgevoerd. Het product wat wij hebben opgeleve
 
 ## Reflectie
 Naar mijn eigen ervaring heb ik dit eerste project als een succes mogen afsluiten. 
-Zelf ben ik altijd erg optimistisch en ga ik vol gas er tegen aan. Late avonden aan 't project
+Zelf ben ik altijd erg optimistisch en ga ik vol gas er tegen aan. Late avonden aan 't project heb ik zoveel mogelijk voorkomen om zo aan de afspraken te voldoen.
