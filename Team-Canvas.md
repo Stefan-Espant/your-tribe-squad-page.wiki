@@ -15,3 +15,8 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle en, s
 We hebben gedurende het project gewerkt met het planningboard om in kaart te brengen welke taken er nog open stonden en wie wat op pakt.
 
 ![planningboard-squadpage](https://user-images.githubusercontent.com/112861180/191468405-cc5243f8-bb53-407a-9541-1028b19cb68b.png)
+
+We hebben gedurende het project teams gezet als communicatie kanaal.
+
+<img width="982" alt="Screenshot 2022-09-23 at 13 39 09" src="https://user-images.githubusercontent.com/106346778/191952590-78b2ad39-c8b1-4db4-8f28-edea683b9111.png">
+
