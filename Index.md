@@ -55,9 +55,13 @@ Tijdens het integreren ontstond er een merge conflict waarbij in de live code bi
 
 Tijdens het valideren heeft Stefan de broncode van de index.html 3x aangepast.
 De meeste fouten waren het verkeerd linken van Javascript bestanden, 
-<img width="1080" alt="Schermafbeelding 2022-09-22 om 13 52 49" src="https://user-images.githubusercontent.com/89298385/191744293-f5852d3c-4d5b-4748-8b6a-4d550a00669c.png">
-<img width="1080" alt="Schermafbeelding 2022-09-22 om 13 53 02" src="https://user-images.githubusercontent.com/89298385/191744302-f21a6a4c-d2ba-4955-8bf6-218e8d985f32.png">
-<img width="1080" alt="Schermafbeelding 2022-09-22 om 14 04 21" src="https://user-images.githubusercontent.com/89298385/191744308-6039a1d5-824f-44a8-ac64-592d412fae5c.png">
+<img width="960" alt="Schermafbeelding 2022-09-22 om 13 52 49" src="https://user-images.githubusercontent.com/89298385/191744293-f5852d3c-4d5b-4748-8b6a-4d550a00669c.png">
+<img width="960" alt="Schermafbeelding 2022-09-22 om 13 53 02" src="https://user-images.githubusercontent.com/89298385/191744302-f21a6a4c-d2ba-4955-8bf6-218e8d985f32.png">
+<br>
+<br>
+Tot slot gaf die nog 2 laatste fouten waarvan de link van het Javascript bestand verkeerd was ingesteld.<br>
+Deze was simpel op te lossen op type en text van plaats te wisselen.
+<img width="960" alt="Schermafbeelding 2022-09-22 om 14 04 21" src="https://user-images.githubusercontent.com/89298385/191744308-6039a1d5-824f-44a8-ac64-592d412fae5c.png">
 
 
 
