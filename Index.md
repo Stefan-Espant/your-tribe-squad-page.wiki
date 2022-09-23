@@ -30,7 +30,7 @@ Twee onderstaande schetsen zijn van Stefan.
 Luuk was in deze fase nog geen onderdeel van ons team en heeft daarom geen schets. 
 
 ### Eindschets 
-Individueel heeft elk teamlid schetsen gemaakt. <br>Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
+Individueel heeft elk teamlid schetsen gemaakt. <br>Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.<br>
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
 
 
